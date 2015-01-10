@@ -6,7 +6,7 @@
 
 template:
 ```markdown
-# [OSWS](https://github.com/OSWS) Description for module
+# [OSWS](https://github.com/OSWS) Full name of module
 > version: 0.0.0 beta
 
 ### [documentation](https://github.com/OSWS/OSWS-Renderer-ts/wiki)
